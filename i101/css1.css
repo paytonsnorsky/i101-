@@ -1,0 +1,31 @@
+p{
+    .main{
+        color:red;
+    }
+}
+table{
+    border-width: thin;
+    border-color: black;
+    border-style: solid;
+    border-collapse: collapse;
+}
+table, th{
+    border-width: thin;
+    border-color: black;
+    border-style: solid;
+    border-collapse: collapse;
+}
+table, th, td{
+    border-width: thin;
+    border-color: black;
+    border-style: solid;
+    border-collapse: collapse;
+}
+th{
+    background-color: black;
+    color: #FFFFFF;
+}
+.tableRed{
+    background-color: firebrick;
+    color: springgreen
+}

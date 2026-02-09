@@ -1,0 +1,32 @@
+li{
+    display: inline;
+    list-style-type: none;
+    float: left;
+    border-right-color: #bbb;
+    border-right-width: 1px;
+    border-right-style: solid;
+}
+
+li a{
+    display: block;
+    color: blue;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(41, 55, 57);
+}
+
+li a:hover{
+    background-color: #111;
+}
+
+li b{
+    display: block;
+    color: blue;
+    padding: 20px;
+    text-align: center;
+    background-color: rgb(41, 55, 57); 
+}
+
+li b:hover{
+    background-color: #111;
+}

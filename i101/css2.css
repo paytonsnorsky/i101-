@@ -1,0 +1,35 @@
+.backgrounds {
+    background-image: url("images/samplegates.jpg");
+    height: 290px;
+    width: 450px;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.pSample {
+    color: #FFFFFF;
+    font-weight: bold;
+}
+
+.iuplace {
+    padding: 7px;
+    margin: 1in 2in 4.5in 3in;
+}
+
+.div1 {
+    border-style: dashed;
+    border-radius: 25px;
+    color:blue;
+    border-color:black;
+    padding-right: 6px;
+    padding-left: 6px;
+}
+
+.div2 {
+    border-style: dotted;
+    border-radius: 25px;
+    color:red;
+    border-color:black;
+    padding-right:6px;
+    padding-left:6px;
+}
